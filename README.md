@@ -4,7 +4,7 @@
 
 ### Интерактивная энциклопедия Вселенной с 3D-картой звёзд и Солнечной системой в реальном масштабе
 
-*An interactive universe encyclopedia: 3D star map, a true-scale Solar System, a 195-country Earth atlas and a detailed Moon — built with React, Three.js and real scientific data.*
+[English](README.en.md) · **Русский**
 
 <br/>
 
